@@ -1,0 +1,41 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+*.ipr
+*.iws
+
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper-downloader.jar
+
+### Logs ###
+*.log
+logs/
+hs_err_pid*
+replay_pid*
+
+### OS / Misc ###
+.DS_Store
+Thumbs.db
+
+### Docker ###
+*.pid
+*.seed
+*.pid.lock
+
+### Spring Boot ###
+*.war
+*.ear
+
+### Test reports / coverage ###
+surefire-reports/
+jacoco.exec
+jacoco-ut.exec
+jacoco-it.exec
+
+### Other ###
+*.class
+*.swp
